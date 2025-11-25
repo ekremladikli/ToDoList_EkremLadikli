@@ -1,0 +1,2 @@
+[assembly: XmlnsDefinition("http://schemas.microsoft.com/dotnet/maui/global", "ToDoList_EkremLadikli")]
+[assembly: XmlnsDefinition("http://schemas.microsoft.com/dotnet/maui/global", "ToDoList_EkremLadikli.Pages")]
